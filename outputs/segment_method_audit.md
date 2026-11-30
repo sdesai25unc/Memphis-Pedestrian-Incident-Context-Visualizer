@@ -65,8 +65,8 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=1489) | 1105 (74.2%) | 384 (25.8%) | (in City) | (in City) |
-| NEW segment, surface (n=1456) | 1156 (79.4%) | 300 (20.6%) | 24 sep. | 9 sep. |
+| OLD distance (n=1490) | 1105 (74.2%) | 385 (25.8%) | (in City) | (in City) |
+| NEW segment, surface (n=1457) | 1156 (79.3%) | 301 (20.7%) | 24 sep. | 9 sep. |
 
 **FATAL crashes**
 
@@ -75,10 +75,10 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | OLD distance (n=192) | 132 (68.8%) | 60 (31.2%) | (in City) | (in City) |
 | NEW segment, surface (n=180) | 127 (70.6%) | 53 (29.4%) | 10 sep. | 2 sep. |
 
-**Crashes that changed label: 465 of 1489** (reconciles: sum still 1489; fatal 192).
+**Crashes that changed label: 466 of 1490** (reconciles: sum still 1490; fatal 192).
 
 ```
-  TDOT               -> TDOT state route   : 245
+  TDOT               -> TDOT state route   : 246
   TDOT               -> City of Memphis    : 132
   City of Memphis    -> TDOT state route   : 55
   City of Memphis    -> Interstate (TDOT)  : 21
@@ -93,7 +93,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 |---|---|---|
 | POPLAR | 34/20 | 33/21/0/0 |
 | LAMAR | 3/32 | 0/35/0/0 |
-| SUMMER | 6/17 | 1/22/0/0 |
+| SUMMER | 6/18 | 1/23/0/0 |
 | UNION | 6/38 | 2/42/0/0 |
 | JACKSON | 4/18 | 1/21/0/0 |
 | PARK | 29/3 | 32/0/0/0 |
@@ -108,7 +108,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
   300953626 JACKSON AVE          ov10=0.39 oldDistToSR=2.8m  (35.17769,-89.93764)
 ```
 
-**Reframe check:** new surface split City 79.4% vs TDOT 20.6% — City still owns the majority of surface crashes; fatal surface City 70.6% vs TDOT 29.4%.
+**Reframe check:** new surface split City 79.3% vs TDOT 20.7% — City still owns the majority of surface crashes; fatal surface City 70.6% vs TDOT 29.4%.
 
 ## Phase 4 — display layer
 

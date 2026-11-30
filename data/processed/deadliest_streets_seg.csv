@@ -4,7 +4,7 @@ UNION AVE,44,9,11,TDOT state route,False,35.0,6
 LAMAR AVE,35,8,9,TDOT state route,False,40.0,7
 WINCHESTER RD,32,5,7,City of Memphis,False,45.0,7
 PARK AVE,26,4,7,City of Memphis,False,40.0,4
-SUMMER AVE,22,5,5,TDOT state route,False,40.0,7
+SUMMER AVE,23,5,5,TDOT state route,False,40.0,7
 JACKSON AVE,22,3,4,TDOT state route,False,40.0,4
 E SHELBY DR,21,3,4,TDOT state route,False,45.0,7
 AIRWAYS BLVD,19,4,4,City of Memphis,True,40.0,7
