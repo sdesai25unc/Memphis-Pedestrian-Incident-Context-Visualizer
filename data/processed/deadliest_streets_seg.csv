@@ -131,6 +131,7 @@ NEW TCHULAHOMA RD,2,1,0,City of Memphis,False,45.0,4
 DECATUR ST,2,1,0,City of Memphis,False,30.0,2
 DEADRICK AVE,2,1,1,City of Memphis,False,35.0,2
 HUDSON ST,2,1,0,City of Memphis,False,30.0,2
+S CAMILLA ST,2,1,1,City of Memphis,False,30.0,2
 W LEVI RD,2,1,1,City of Memphis,False,35.0,2
 ELDRIDGE AVE,2,1,0,City of Memphis,False,30.0,2
 N BELLEVUE BLVD,2,1,0,City of Memphis,False,35.0,2
@@ -169,11 +170,13 @@ CELLA ST,2,0,0,City of Memphis,False,30.0,2
 GRACELAND DR,2,0,0,City of Memphis,False,30.0,2
 GRUBER DR,2,0,0,City of Memphis,False,30.0,2
 US HIGHWAY 64,2,0,1,TDOT state route,False,45.0,5
+ROBIN HOOD LN,2,0,1,City of Memphis,False,35.0,2
 CHANNEL AVE,2,0,0,City of Memphis,False,40.0,2
 NEWBERRY AVE,2,0,0,City of Memphis,False,30.0,2
 N PAULINE ST,2,0,0,City of Memphis,False,30.0,5
 N PARKWAY,2,0,0,TDOT state route,False,40.0,2
 GOODLETT RD,2,0,2,City of Memphis,False,35.0,2
+CHERRY RD,2,0,0,City of Memphis,False,35.0,4
 MYNDERS AVE,2,0,0,City of Memphis,False,30.0,2
 LESTER ST,2,0,1,City of Memphis,False,30.0,2
 FARMVILLE AVE,2,0,1,City of Memphis,False,30.0,2
@@ -208,7 +211,6 @@ FAIRBROOK AVE,1,1,0,City of Memphis,False,30.0,2
 S AVALON ST,1,1,0,City of Memphis,False,35.0,2
 CRUMP RD,1,1,0,City of Memphis,False,30.0,2
 N EVERGREEN ST,1,1,0,City of Memphis,False,35.0,3
-S CAMILLA ST,1,1,0,City of Memphis,False,30.0,2
 ALOHA AVE,1,1,0,City of Memphis,False,30.0,2
 N MENDENHALL RD,1,1,0,City of Memphis,False,40.0,4
 NEW WILLOW RD,1,1,0,City of Memphis,False,35.0,2
@@ -357,7 +359,6 @@ ENTERPRISE AVE,1,0,1,City of Memphis,False,30.0,2
 HOBSON RD,1,0,0,City of Memphis,False,30.0,2
 WORTHINGTON ST,1,0,1,City of Memphis,False,30.0,2
 SHELLEY RENEE LN,1,0,0,City of Memphis,False,30.0,2
-ROBIN HOOD LN,1,0,1,City of Memphis,False,35.0,2
 WALES AVE,1,0,0,City of Memphis,False,35.0,2
 ESTATE DR,1,0,0,City of Memphis,False,30.0,5
 PINEBROOK DR,1,0,1,City of Memphis,False,30.0,2
@@ -507,7 +508,6 @@ FLYNN RD,1,0,0,City of Memphis,False,30.0,2
 SAM COOPER BLVD W,1,0,0,City of Memphis,False,65.0,2
 MARBLE AVE,1,0,1,City of Memphis,False,30.0,2
 MEADOWS LN,1,0,0,City of Memphis,False,30.0,2
-CHERRY RD,1,0,0,City of Memphis,False,40.0,4
 REESE RD,1,0,0,City of Memphis,False,30.0,2
 POLK AVE,1,0,0,City of Memphis,False,30.0,2
 PINEY WOODS AVE,1,0,0,City of Memphis,False,30.0,2
