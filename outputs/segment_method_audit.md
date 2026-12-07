@@ -65,8 +65,8 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=1498) | 1111 (74.2%) | 387 (25.8%) | (in City) | (in City) |
-| NEW segment, surface (n=1465) | 1162 (79.3%) | 303 (20.7%) | 24 sep. | 9 sep. |
+| OLD distance (n=1500) | 1111 (74.1%) | 389 (25.9%) | (in City) | (in City) |
+| NEW segment, surface (n=1467) | 1163 (79.3%) | 304 (20.7%) | 24 sep. | 9 sep. |
 
 **FATAL crashes**
 
@@ -75,11 +75,11 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | OLD distance (n=193) | 132 (68.4%) | 61 (31.6%) | (in City) | (in City) |
 | NEW segment, surface (n=181) | 127 (70.2%) | 54 (29.8%) | 10 sep. | 2 sep. |
 
-**Crashes that changed label: 468 of 1498** (reconciles: sum still 1498; fatal 193).
+**Crashes that changed label: 470 of 1500** (reconciles: sum still 1500; fatal 193).
 
 ```
-  TDOT               -> TDOT state route   : 248
-  TDOT               -> City of Memphis    : 132
+  TDOT               -> TDOT state route   : 249
+  TDOT               -> City of Memphis    : 133
   City of Memphis    -> TDOT state route   : 55
   City of Memphis    -> Interstate (TDOT)  : 21
   City of Memphis    -> Interstate ramp    : 5
@@ -101,7 +101,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | WINCHESTER | 33/0 | 32/0/0/1 |
 | AIRWAYS | 9/10 | 13/6/0/0 |
 
-**Join-quality watchlist** — 3 of the 132 TDOT→City crashes sit on a segment that overlaps a state route ≥30% yet was tagged City (possible under-tagged carriageway / name gap — eyeball these; the rest are genuine city cross-streets near intersections):
+**Join-quality watchlist** — 3 of the 133 TDOT→City crashes sit on a segment that overlaps a state route ≥30% yet was tagged City (possible under-tagged carriageway / name gap — eyeball these; the rest are genuine city cross-streets near intersections):
 ```
   300968447 E RAINES RD          ov10=1.00 oldDistToSR=3.5m  (35.03850,-89.91717)
   300981287 N BELLEVUE BLVD      ov10=0.90 oldDistToSR=10.5m  (35.15429,-90.01961)

@@ -6,7 +6,7 @@ WINCHESTER RD,32,5,7,City of Memphis,False,45.0,7
 PARK AVE,26,4,7,City of Memphis,False,40.0,4
 SUMMER AVE,23,5,5,TDOT state route,False,40.0,7
 JACKSON AVE,22,3,4,TDOT state route,False,40.0,4
-E SHELBY DR,21,3,4,TDOT state route,False,45.0,7
+E SHELBY DR,22,3,5,TDOT state route,False,45.0,7
 S THIRD ST,19,8,3,TDOT state route,False,45.0,7
 AIRWAYS BLVD,19,4,4,City of Memphis,True,40.0,7
 E RAINES RD,18,3,3,City of Memphis,False,40.0,5
@@ -176,6 +176,7 @@ NEWBERRY AVE,2,0,0,City of Memphis,False,30.0,2
 N PAULINE ST,2,0,0,City of Memphis,False,30.0,5
 N PARKWAY,2,0,0,TDOT state route,False,40.0,2
 GOODLETT RD,2,0,2,City of Memphis,False,35.0,2
+AYERS ST,2,0,0,City of Memphis,False,35.0,2
 CHERRY RD,2,0,0,City of Memphis,False,35.0,4
 MYNDERS AVE,2,0,0,City of Memphis,False,30.0,2
 LESTER ST,2,0,1,City of Memphis,False,30.0,2
@@ -390,7 +391,6 @@ TUNIS CV,1,0,0,City of Memphis,False,25.0,2
 PIKES PEAK AVE,1,0,0,City of Memphis,False,30.0,2
 KIRBY TERRACE DR,1,0,0,City of Memphis,False,30.0,2
 FARONIA RD,1,0,0,City of Memphis,False,35.0,2
-AYERS ST,1,0,0,City of Memphis,False,35.0,2
 CHICKERING LN,1,0,0,City of Memphis,False,30.0,3
 GRAY DUCK DR,1,0,0,City of Memphis,False,30.0,2
 WELLS STATION RD,1,0,0,City of Memphis,False,35.0,2
