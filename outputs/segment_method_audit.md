@@ -57,7 +57,7 @@
   MONROE AVE                 ov10=0.94 name_match=False MTFCC=S1400
 ```
 
-Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest_streets_seg.csv (587 streets).
+Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest_streets_seg.csv (588 streets).
 
 ## Phase 3 — old (distance) vs new (segment) split
 
@@ -65,8 +65,8 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=1500) | 1111 (74.1%) | 389 (25.9%) | (in City) | (in City) |
-| NEW segment, surface (n=1467) | 1163 (79.3%) | 304 (20.7%) | 24 sep. | 9 sep. |
+| OLD distance (n=1504) | 1115 (74.1%) | 389 (25.9%) | (in City) | (in City) |
+| NEW segment, surface (n=1471) | 1167 (79.3%) | 304 (20.7%) | 24 sep. | 9 sep. |
 
 **FATAL crashes**
 
@@ -75,7 +75,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | OLD distance (n=193) | 132 (68.4%) | 61 (31.6%) | (in City) | (in City) |
 | NEW segment, surface (n=181) | 127 (70.2%) | 54 (29.8%) | 10 sep. | 2 sep. |
 
-**Crashes that changed label: 470 of 1500** (reconciles: sum still 1500; fatal 193).
+**Crashes that changed label: 470 of 1504** (reconciles: sum still 1504; fatal 193).
 
 ```
   TDOT               -> TDOT state route   : 249
