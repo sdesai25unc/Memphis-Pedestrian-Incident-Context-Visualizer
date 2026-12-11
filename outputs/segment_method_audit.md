@@ -65,8 +65,8 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=1504) | 1115 (74.1%) | 389 (25.9%) | (in City) | (in City) |
-| NEW segment, surface (n=1471) | 1167 (79.3%) | 304 (20.7%) | 24 sep. | 9 sep. |
+| OLD distance (n=1505) | 1115 (74.1%) | 390 (25.9%) | (in City) | (in City) |
+| NEW segment, surface (n=1472) | 1167 (79.3%) | 305 (20.7%) | 24 sep. | 9 sep. |
 
 **FATAL crashes**
 
@@ -75,10 +75,10 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | OLD distance (n=193) | 132 (68.4%) | 61 (31.6%) | (in City) | (in City) |
 | NEW segment, surface (n=181) | 127 (70.2%) | 54 (29.8%) | 10 sep. | 2 sep. |
 
-**Crashes that changed label: 470 of 1504** (reconciles: sum still 1504; fatal 193).
+**Crashes that changed label: 471 of 1505** (reconciles: sum still 1505; fatal 193).
 
 ```
-  TDOT               -> TDOT state route   : 249
+  TDOT               -> TDOT state route   : 250
   TDOT               -> City of Memphis    : 133
   City of Memphis    -> TDOT state route   : 55
   City of Memphis    -> Interstate (TDOT)  : 21
@@ -95,7 +95,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | LAMAR | 3/32 | 0/35/0/0 |
 | SUMMER | 6/18 | 1/23/0/0 |
 | UNION | 6/38 | 2/42/0/0 |
-| JACKSON | 4/18 | 1/21/0/0 |
+| JACKSON | 4/19 | 1/22/0/0 |
 | PARK | 29/3 | 32/0/0/0 |
 | GETWELL | 15/4 | 11/8/0/0 |
 | WINCHESTER | 33/0 | 32/0/0/1 |
