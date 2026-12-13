@@ -18,14 +18,14 @@
 
 ## Final crash split
 
-In-Memphis crashes: **1505** (193 fatal) = surface **1467** + limited-access **38**.
+In-Memphis crashes: **1507** (193 fatal) = surface **1469** + limited-access **38**.
 
 **Surface City vs TDOT — point estimate (corner crashes as city) + range upper bound:**
 
 | | City | TDOT |
 |---|---|---|
-| ALL — point (1467) | 1161 (79.1%) | 306 (20.9%) |
-| ALL — upper (+68 corner) | 1093 (74.5%) | 374 (25.5%) |
+| ALL — point (1469) | 1162 (79.1%) | 307 (20.9%) |
+| ALL — upper (+68 corner) | 1094 (74.5%) | 375 (25.5%) |
 | FATAL — point (179) | 124 (69.3%) | 55 (30.7%) |
 | FATAL — upper (+5 corner) | 119 (66.5%) | 60 (33.5%) |
 
@@ -35,6 +35,6 @@ In-Memphis crashes: **1505** (193 fatal) = surface **1467** + limited-access **3
 
 ## Reconciliation
 
-- surface 1467 + limited-access 38 = **1505** (expected 1505) ✓
+- surface 1469 + limited-access 38 = **1507** (expected 1507) ✓
 - surface fatal 179 + limited-access fatal 14 = **193** (expected 193) ✓
 - category changes vs seg-method (script 14): **1** City→TDOT (completeness force-rule), **5** City→limited-access (Sam Cooper). (Interstate-ramp crashes were only relabeled 'Interstate ramp (TDOT)' — same category, not a move.)
