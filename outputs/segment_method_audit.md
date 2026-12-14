@@ -57,7 +57,7 @@
   MONROE AVE                 ov10=0.94 name_match=False MTFCC=S1400
 ```
 
-Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest_streets_seg.csv (588 streets).
+Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest_streets_seg.csv (590 streets).
 
 ## Phase 3 — old (distance) vs new (segment) split
 
@@ -65,8 +65,8 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=1507) | 1116 (74.1%) | 391 (25.9%) | (in City) | (in City) |
-| NEW segment, surface (n=1474) | 1168 (79.2%) | 306 (20.8%) | 24 sep. | 9 sep. |
+| OLD distance (n=1512) | 1119 (74.0%) | 393 (26.0%) | (in City) | (in City) |
+| NEW segment, surface (n=1479) | 1172 (79.2%) | 307 (20.8%) | 24 sep. | 9 sep. |
 
 **FATAL crashes**
 
@@ -75,11 +75,11 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | OLD distance (n=193) | 132 (68.4%) | 61 (31.6%) | (in City) | (in City) |
 | NEW segment, surface (n=181) | 127 (70.2%) | 54 (29.8%) | 10 sep. | 2 sep. |
 
-**Crashes that changed label: 472 of 1507** (reconciles: sum still 1507; fatal 193).
+**Crashes that changed label: 474 of 1512** (reconciles: sum still 1512; fatal 193).
 
 ```
-  TDOT               -> TDOT state route   : 251
-  TDOT               -> City of Memphis    : 133
+  TDOT               -> TDOT state route   : 252
+  TDOT               -> City of Memphis    : 134
   City of Memphis    -> TDOT state route   : 55
   City of Memphis    -> Interstate (TDOT)  : 21
   City of Memphis    -> Interstate ramp    : 5
@@ -91,17 +91,17 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 
 | street | OLD City/TDOT | NEW City/TDOT/Int/Ramp |
 |---|---|---|
-| POPLAR | 34/20 | 33/21/0/0 |
+| POPLAR | 35/20 | 34/21/0/0 |
 | LAMAR | 3/32 | 0/35/0/0 |
 | SUMMER | 6/18 | 1/23/0/0 |
-| UNION | 6/38 | 2/42/0/0 |
+| UNION | 6/39 | 2/43/0/0 |
 | JACKSON | 4/19 | 1/22/0/0 |
 | PARK | 29/3 | 32/0/0/0 |
 | GETWELL | 15/4 | 11/8/0/0 |
 | WINCHESTER | 33/0 | 32/0/0/1 |
 | AIRWAYS | 9/10 | 13/6/0/0 |
 
-**Join-quality watchlist** — 3 of the 133 TDOT→City crashes sit on a segment that overlaps a state route ≥30% yet was tagged City (possible under-tagged carriageway / name gap — eyeball these; the rest are genuine city cross-streets near intersections):
+**Join-quality watchlist** — 3 of the 134 TDOT→City crashes sit on a segment that overlaps a state route ≥30% yet was tagged City (possible under-tagged carriageway / name gap — eyeball these; the rest are genuine city cross-streets near intersections):
 ```
   300968447 E RAINES RD          ov10=1.00 oldDistToSR=3.5m  (35.03850,-89.91717)
   300981287 N BELLEVUE BLVD      ov10=0.90 oldDistToSR=10.5m  (35.15429,-90.01961)
