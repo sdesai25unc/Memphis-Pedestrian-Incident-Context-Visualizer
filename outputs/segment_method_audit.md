@@ -65,8 +65,8 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=1513) | 1120 (74.0%) | 393 (26.0%) | (in City) | (in City) |
-| NEW segment, surface (n=1480) | 1173 (79.3%) | 307 (20.7%) | 24 sep. | 9 sep. |
+| OLD distance (n=1514) | 1121 (74.0%) | 393 (26.0%) | (in City) | (in City) |
+| NEW segment, surface (n=1481) | 1174 (79.3%) | 307 (20.7%) | 24 sep. | 9 sep. |
 
 **FATAL crashes**
 
@@ -75,7 +75,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | OLD distance (n=193) | 132 (68.4%) | 61 (31.6%) | (in City) | (in City) |
 | NEW segment, surface (n=181) | 127 (70.2%) | 54 (29.8%) | 10 sep. | 2 sep. |
 
-**Crashes that changed label: 474 of 1513** (reconciles: sum still 1513; fatal 193).
+**Crashes that changed label: 474 of 1514** (reconciles: sum still 1514; fatal 193).
 
 ```
   TDOT               -> TDOT state route   : 252
