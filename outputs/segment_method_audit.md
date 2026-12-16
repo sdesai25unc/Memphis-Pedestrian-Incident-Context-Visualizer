@@ -65,17 +65,17 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=1514) | 1121 (74.0%) | 393 (26.0%) | (in City) | (in City) |
-| NEW segment, surface (n=1481) | 1174 (79.3%) | 307 (20.7%) | 24 sep. | 9 sep. |
+| OLD distance (n=1515) | 1122 (74.1%) | 393 (25.9%) | (in City) | (in City) |
+| NEW segment, surface (n=1482) | 1175 (79.3%) | 307 (20.7%) | 24 sep. | 9 sep. |
 
 **FATAL crashes**
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=193) | 132 (68.4%) | 61 (31.6%) | (in City) | (in City) |
-| NEW segment, surface (n=181) | 127 (70.2%) | 54 (29.8%) | 10 sep. | 2 sep. |
+| OLD distance (n=194) | 133 (68.6%) | 61 (31.4%) | (in City) | (in City) |
+| NEW segment, surface (n=182) | 128 (70.3%) | 54 (29.7%) | 10 sep. | 2 sep. |
 
-**Crashes that changed label: 474 of 1514** (reconciles: sum still 1514; fatal 193).
+**Crashes that changed label: 474 of 1515** (reconciles: sum still 1515; fatal 194).
 
 ```
   TDOT               -> TDOT state route   : 252
@@ -99,7 +99,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | PARK | 29/3 | 32/0/0/0 |
 | GETWELL | 15/4 | 11/8/0/0 |
 | WINCHESTER | 33/0 | 32/0/0/1 |
-| AIRWAYS | 9/10 | 13/6/0/0 |
+| AIRWAYS | 10/10 | 14/6/0/0 |
 
 **Join-quality watchlist** — 3 of the 134 TDOT→City crashes sit on a segment that overlaps a state route ≥30% yet was tagged City (possible under-tagged carriageway / name gap — eyeball these; the rest are genuine city cross-streets near intersections):
 ```
@@ -108,7 +108,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
   300953626 JACKSON AVE          ov10=0.39 oldDistToSR=2.8m  (35.17769,-89.93764)
 ```
 
-**Reframe check:** new surface split City 79.3% vs TDOT 20.7% — City still owns the majority of surface crashes; fatal surface City 70.2% vs TDOT 29.8%.
+**Reframe check:** new surface split City 79.3% vs TDOT 20.7% — City still owns the majority of surface crashes; fatal surface City 70.3% vs TDOT 29.7%.
 
 ## Phase 4 — display layer
 
