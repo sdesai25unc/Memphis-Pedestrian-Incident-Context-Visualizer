@@ -57,7 +57,7 @@
   MONROE AVE                 ov10=0.94 name_match=False MTFCC=S1400
 ```
 
-Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest_streets_seg.csv (591 streets).
+Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest_streets_seg.csv (592 streets).
 
 ## Phase 3 — old (distance) vs new (segment) split
 
@@ -65,8 +65,8 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=1516) | 1122 (74.0%) | 394 (26.0%) | (in City) | (in City) |
-| NEW segment, surface (n=1483) | 1176 (79.3%) | 307 (20.7%) | 24 sep. | 9 sep. |
+| OLD distance (n=1519) | 1125 (74.1%) | 394 (25.9%) | (in City) | (in City) |
+| NEW segment, surface (n=1486) | 1179 (79.3%) | 307 (20.7%) | 24 sep. | 9 sep. |
 
 **FATAL crashes**
 
@@ -75,7 +75,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | OLD distance (n=194) | 133 (68.6%) | 61 (31.4%) | (in City) | (in City) |
 | NEW segment, surface (n=182) | 128 (70.3%) | 54 (29.7%) | 10 sep. | 2 sep. |
 
-**Crashes that changed label: 475 of 1516** (reconciles: sum still 1516; fatal 194).
+**Crashes that changed label: 475 of 1519** (reconciles: sum still 1519; fatal 194).
 
 ```
   TDOT               -> TDOT state route   : 252
@@ -97,7 +97,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | UNION | 6/39 | 2/43/0/0 |
 | JACKSON | 4/19 | 1/22/0/0 |
 | PARK | 29/3 | 32/0/0/0 |
-| GETWELL | 15/4 | 11/8/0/0 |
+| GETWELL | 16/4 | 12/8/0/0 |
 | WINCHESTER | 33/0 | 32/0/0/1 |
 | AIRWAYS | 10/10 | 14/6/0/0 |
 
