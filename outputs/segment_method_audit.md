@@ -57,7 +57,7 @@
   MONROE AVE                 ov10=0.94 name_match=False MTFCC=S1400
 ```
 
-Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest_streets_seg.csv (592 streets).
+Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest_streets_seg.csv (594 streets).
 
 ## Phase 3 — old (distance) vs new (segment) split
 
@@ -65,8 +65,8 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=1519) | 1125 (74.1%) | 394 (25.9%) | (in City) | (in City) |
-| NEW segment, surface (n=1486) | 1179 (79.3%) | 307 (20.7%) | 24 sep. | 9 sep. |
+| OLD distance (n=1524) | 1127 (74.0%) | 397 (26.0%) | (in City) | (in City) |
+| NEW segment, surface (n=1491) | 1182 (79.3%) | 309 (20.7%) | 24 sep. | 9 sep. |
 
 **FATAL crashes**
 
@@ -75,12 +75,12 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | OLD distance (n=194) | 133 (68.6%) | 61 (31.4%) | (in City) | (in City) |
 | NEW segment, surface (n=182) | 128 (70.3%) | 54 (29.7%) | 10 sep. | 2 sep. |
 
-**Crashes that changed label: 475 of 1519** (reconciles: sum still 1519; fatal 194).
+**Crashes that changed label: 479 of 1524** (reconciles: sum still 1524; fatal 194).
 
 ```
-  TDOT               -> TDOT state route   : 252
-  TDOT               -> City of Memphis    : 135
-  City of Memphis    -> TDOT state route   : 55
+  TDOT               -> TDOT state route   : 253
+  TDOT               -> City of Memphis    : 137
+  City of Memphis    -> TDOT state route   : 56
   City of Memphis    -> Interstate (TDOT)  : 21
   City of Memphis    -> Interstate ramp    : 5
   TDOT               -> Interstate ramp    : 4
@@ -93,7 +93,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 |---|---|---|
 | POPLAR | 35/20 | 34/21/0/0 |
 | LAMAR | 3/32 | 0/35/0/0 |
-| SUMMER | 6/18 | 1/23/0/0 |
+| SUMMER | 7/19 | 1/25/0/0 |
 | UNION | 6/39 | 2/43/0/0 |
 | JACKSON | 4/19 | 1/22/0/0 |
 | PARK | 29/3 | 32/0/0/0 |
@@ -101,7 +101,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | WINCHESTER | 33/0 | 32/0/0/1 |
 | AIRWAYS | 10/10 | 14/6/0/0 |
 
-**Join-quality watchlist** — 3 of the 135 TDOT→City crashes sit on a segment that overlaps a state route ≥30% yet was tagged City (possible under-tagged carriageway / name gap — eyeball these; the rest are genuine city cross-streets near intersections):
+**Join-quality watchlist** — 3 of the 137 TDOT→City crashes sit on a segment that overlaps a state route ≥30% yet was tagged City (possible under-tagged carriageway / name gap — eyeball these; the rest are genuine city cross-streets near intersections):
 ```
   300968447 E RAINES RD          ov10=1.00 oldDistToSR=3.5m  (35.03850,-89.91717)
   300981287 N BELLEVUE BLVD      ov10=0.90 oldDistToSR=10.5m  (35.15429,-90.01961)
