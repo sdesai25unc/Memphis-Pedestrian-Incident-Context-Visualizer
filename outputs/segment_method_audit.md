@@ -65,17 +65,17 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=1524) | 1127 (74.0%) | 397 (26.0%) | (in City) | (in City) |
-| NEW segment, surface (n=1491) | 1182 (79.3%) | 309 (20.7%) | 24 sep. | 9 sep. |
+| OLD distance (n=1525) | 1128 (74.0%) | 397 (26.0%) | (in City) | (in City) |
+| NEW segment, surface (n=1492) | 1183 (79.3%) | 309 (20.7%) | 24 sep. | 9 sep. |
 
 **FATAL crashes**
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=194) | 133 (68.6%) | 61 (31.4%) | (in City) | (in City) |
-| NEW segment, surface (n=182) | 128 (70.3%) | 54 (29.7%) | 10 sep. | 2 sep. |
+| OLD distance (n=195) | 133 (68.2%) | 62 (31.8%) | (in City) | (in City) |
+| NEW segment, surface (n=183) | 128 (69.9%) | 55 (30.1%) | 10 sep. | 2 sep. |
 
-**Crashes that changed label: 479 of 1524** (reconciles: sum still 1524; fatal 194).
+**Crashes that changed label: 479 of 1525** (reconciles: sum still 1525; fatal 195).
 
 ```
   TDOT               -> TDOT state route   : 253
@@ -108,7 +108,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
   300953626 JACKSON AVE          ov10=0.39 oldDistToSR=2.8m  (35.17769,-89.93764)
 ```
 
-**Reframe check:** new surface split City 79.3% vs TDOT 20.7% — City still owns the majority of surface crashes; fatal surface City 70.3% vs TDOT 29.7%.
+**Reframe check:** new surface split City 79.3% vs TDOT 20.7% — City still owns the majority of surface crashes; fatal surface City 69.9% vs TDOT 30.1%.
 
 ## Phase 4 — display layer
 

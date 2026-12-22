@@ -17,14 +17,14 @@
 ## 3. Union crashes (within 30 m of centerline)
 
 - Total: **52** (9 fatal)  *(deadliest-list anchor ≈ 36/8; the 30 m buffer catches a few more than the nearest-street assignment)*.
-- **Crossing-relevant (On Roadway / In Crosswalk): 44** (8 fatal) — the headline set.
-- Non-crossing (Outside Traffic / Not on Roadway / Unknown): 8 (1 fatal) — reported, excluded from the distance stat.
+- **Crossing-relevant (On Roadway / In Crosswalk): 45** (8 fatal) — the headline set.
+- Non-crossing (Outside Traffic / Not on Roadway / Unknown): 7 (1 fatal) — reported, excluded from the distance stat.
 
 ## 4. Distance from a crossing-relevant crash to the nearest safe crossing (along-corridor)
 
-- mean **179 ft (55 m)**, median **24 ft (7 m)**, max 864 ft (263 m).
-- struck **> 100 ft** from the nearest safe crossing: **19/44 (43%)**; **> 250 ft**: **12/44 (27%)**.
-- **Bimodal split:** **25 struck AT/near a Union crossing** (≤100 ft), **12 struck in a gap** (>250 ft), 7 in between — of 44 crossing-relevant.
+- mean **181 ft (55 m)**, median **39 ft (12 m)**, max 864 ft (263 m).
+- struck **> 100 ft** from the nearest safe crossing: **20/45 (44%)**; **> 250 ft**: **13/45 (29%)**.
+- **Bimodal split:** **25 struck AT/near a Union crossing** (≤100 ft), **13 struck in a gap** (>250 ft), 7 in between — of 45 crossing-relevant.
 - fatal crossing-relevant crashes' distances: 0 ft (0 m), 3 ft (1 m), 3 ft (1 m), 65 ft (20 m), 244 ft (74 m), 246 ft (75 m), 729 ft (222 m), 864 ft (263 m).
 
 ## 5. Longest gap vs FHWA best-practice spacing
