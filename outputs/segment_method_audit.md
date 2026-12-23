@@ -65,8 +65,8 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=1525) | 1128 (74.0%) | 397 (26.0%) | (in City) | (in City) |
-| NEW segment, surface (n=1492) | 1183 (79.3%) | 309 (20.7%) | 24 sep. | 9 sep. |
+| OLD distance (n=1526) | 1128 (73.9%) | 398 (26.1%) | (in City) | (in City) |
+| NEW segment, surface (n=1493) | 1183 (79.2%) | 310 (20.8%) | 24 sep. | 9 sep. |
 
 **FATAL crashes**
 
@@ -75,10 +75,10 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | OLD distance (n=195) | 133 (68.2%) | 62 (31.8%) | (in City) | (in City) |
 | NEW segment, surface (n=183) | 128 (69.9%) | 55 (30.1%) | 10 sep. | 2 sep. |
 
-**Crashes that changed label: 479 of 1525** (reconciles: sum still 1525; fatal 195).
+**Crashes that changed label: 480 of 1526** (reconciles: sum still 1526; fatal 195).
 
 ```
-  TDOT               -> TDOT state route   : 253
+  TDOT               -> TDOT state route   : 254
   TDOT               -> City of Memphis    : 137
   City of Memphis    -> TDOT state route   : 56
   City of Memphis    -> Interstate (TDOT)  : 21
@@ -94,7 +94,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | POPLAR | 35/20 | 34/21/0/0 |
 | LAMAR | 3/32 | 0/35/0/0 |
 | SUMMER | 7/19 | 1/25/0/0 |
-| UNION | 6/39 | 2/43/0/0 |
+| UNION | 6/40 | 2/44/0/0 |
 | JACKSON | 4/19 | 1/22/0/0 |
 | PARK | 29/3 | 32/0/0/0 |
 | GETWELL | 16/4 | 12/8/0/0 |
@@ -108,7 +108,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
   300953626 JACKSON AVE          ov10=0.39 oldDistToSR=2.8m  (35.17769,-89.93764)
 ```
 
-**Reframe check:** new surface split City 79.3% vs TDOT 20.7% — City still owns the majority of surface crashes; fatal surface City 69.9% vs TDOT 30.1%.
+**Reframe check:** new surface split City 79.2% vs TDOT 20.8% — City still owns the majority of surface crashes; fatal surface City 69.9% vs TDOT 30.1%.
 
 ## Phase 4 — display layer
 
