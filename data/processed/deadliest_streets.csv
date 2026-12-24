@@ -46,6 +46,7 @@ SOUTHERN AVE,7,0,0,City of Memphis,False,35.0,2
 S MENDENHALL RD,7,0,2,City of Memphis,False,40.0,7
 JEFFERSON AVE,6,1,0,City of Memphis,True,40.0,4
 N DUNLAP ST,6,1,0,City of Memphis,True,30.0,2
+AUSTIN PEAY HWY,6,1,1,TDOT,False,45.0,7
 PRIVATE DR,6,0,0,City of Memphis,False,25.0,2
 MOUNT MORIAH ROAD EXT,6,0,1,City of Memphis,False,40.0,5
 TILLMAN ST,6,0,1,TDOT,True,35.0,4
@@ -60,7 +61,6 @@ YALE RD,5,1,1,City of Memphis,True,40.0,5
 E ALCY RD,5,0,0,City of Memphis,True,35.0,2
 DELLWOOD AVE,5,0,2,City of Memphis,False,35.0,2
 COVINGTON PIKE,5,0,1,City of Memphis,True,40.0,5
-AUSTIN PEAY HWY,5,0,1,TDOT,False,45.0,7
 SHELBY OAKS DR,5,0,3,City of Memphis,False,40.0,4
 W RAINES RD,5,0,0,City of Memphis,True,40.0,5
 PENDLETON ST,5,0,1,City of Memphis,True,40.0,4

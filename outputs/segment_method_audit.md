@@ -65,21 +65,21 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=1526) | 1128 (73.9%) | 398 (26.1%) | (in City) | (in City) |
-| NEW segment, surface (n=1493) | 1183 (79.2%) | 310 (20.8%) | 24 sep. | 9 sep. |
+| OLD distance (n=1527) | 1128 (73.9%) | 399 (26.1%) | (in City) | (in City) |
+| NEW segment, surface (n=1494) | 1184 (79.3%) | 310 (20.7%) | 24 sep. | 9 sep. |
 
 **FATAL crashes**
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=195) | 133 (68.2%) | 62 (31.8%) | (in City) | (in City) |
-| NEW segment, surface (n=183) | 128 (69.9%) | 55 (30.1%) | 10 sep. | 2 sep. |
+| OLD distance (n=196) | 133 (67.9%) | 63 (32.1%) | (in City) | (in City) |
+| NEW segment, surface (n=184) | 129 (70.1%) | 55 (29.9%) | 10 sep. | 2 sep. |
 
-**Crashes that changed label: 480 of 1526** (reconciles: sum still 1526; fatal 195).
+**Crashes that changed label: 481 of 1527** (reconciles: sum still 1527; fatal 196).
 
 ```
   TDOT               -> TDOT state route   : 254
-  TDOT               -> City of Memphis    : 137
+  TDOT               -> City of Memphis    : 138
   City of Memphis    -> TDOT state route   : 56
   City of Memphis    -> Interstate (TDOT)  : 21
   City of Memphis    -> Interstate ramp    : 5
@@ -101,14 +101,14 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | WINCHESTER | 33/0 | 32/0/0/1 |
 | AIRWAYS | 10/10 | 14/6/0/0 |
 
-**Join-quality watchlist** — 3 of the 137 TDOT→City crashes sit on a segment that overlaps a state route ≥30% yet was tagged City (possible under-tagged carriageway / name gap — eyeball these; the rest are genuine city cross-streets near intersections):
+**Join-quality watchlist** — 3 of the 138 TDOT→City crashes sit on a segment that overlaps a state route ≥30% yet was tagged City (possible under-tagged carriageway / name gap — eyeball these; the rest are genuine city cross-streets near intersections):
 ```
   300968447 E RAINES RD          ov10=1.00 oldDistToSR=3.5m  (35.03850,-89.91717)
   300981287 N BELLEVUE BLVD      ov10=0.90 oldDistToSR=10.5m  (35.15429,-90.01961)
   300953626 JACKSON AVE          ov10=0.39 oldDistToSR=2.8m  (35.17769,-89.93764)
 ```
 
-**Reframe check:** new surface split City 79.2% vs TDOT 20.8% — City still owns the majority of surface crashes; fatal surface City 69.9% vs TDOT 30.1%.
+**Reframe check:** new surface split City 79.3% vs TDOT 20.7% — City still owns the majority of surface crashes; fatal surface City 70.1% vs TDOT 29.9%.
 
 ## Phase 4 — display layer
 
