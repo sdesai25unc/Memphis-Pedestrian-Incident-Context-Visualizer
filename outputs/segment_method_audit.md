@@ -65,8 +65,8 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 
 | method | City | TDOT | Interstate | Interstate ramp |
 |---|---|---|---|---|
-| OLD distance (n=1527) | 1128 (73.9%) | 399 (26.1%) | (in City) | (in City) |
-| NEW segment, surface (n=1494) | 1184 (79.3%) | 310 (20.7%) | 24 sep. | 9 sep. |
+| OLD distance (n=1528) | 1129 (73.9%) | 399 (26.1%) | (in City) | (in City) |
+| NEW segment, surface (n=1495) | 1185 (79.3%) | 310 (20.7%) | 24 sep. | 9 sep. |
 
 **FATAL crashes**
 
@@ -75,7 +75,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | OLD distance (n=196) | 133 (67.9%) | 63 (32.1%) | (in City) | (in City) |
 | NEW segment, surface (n=184) | 129 (70.1%) | 55 (29.9%) | 10 sep. | 2 sep. |
 
-**Crashes that changed label: 481 of 1527** (reconciles: sum still 1527; fatal 196).
+**Crashes that changed label: 481 of 1528** (reconciles: sum still 1528; fatal 196).
 
 ```
   TDOT               -> TDOT state route   : 254
@@ -99,7 +99,7 @@ Wrote shelby_crashes_named_seg.csv, shelby_crashes_classified_seg.csv, deadliest
 | PARK | 29/3 | 32/0/0/0 |
 | GETWELL | 16/4 | 12/8/0/0 |
 | WINCHESTER | 33/0 | 32/0/0/1 |
-| AIRWAYS | 10/10 | 14/6/0/0 |
+| AIRWAYS | 11/10 | 15/6/0/0 |
 
 **Join-quality watchlist** — 3 of the 138 TDOT→City crashes sit on a segment that overlaps a state route ≥30% yet was tagged City (possible under-tagged carriageway / name gap — eyeball these; the rest are genuine city cross-streets near intersections):
 ```
